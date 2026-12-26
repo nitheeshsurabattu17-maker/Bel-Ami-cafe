@@ -19,7 +19,7 @@ export function AboutSection() {
             <div className="grid grid-cols-12 gap-4 items-end">
               <div className="col-span-7 overflow-hidden rounded-[6px] bg-[#E8DFCE] shadow-[0_18px_45px_rgba(43,33,26,0.12)]">
                 <img
-                  src="/images/exterior-entrance.jpg"
+                  src="/images/exterior-entrance.webp"
                   alt="Bel-ami red doorway entrance framed by bougainvillea and potted palms on La Bourdonnais Street, White Town"
                   loading="lazy"
                   className="w-full aspect-[3/4] object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
@@ -28,7 +28,7 @@ export function AboutSection() {
 
               <div className="col-span-5 -mb-6 sm:-mb-10 overflow-hidden rounded-[6px] bg-[#E8DFCE] border-4 border-[#FAF6EE] shadow-[0_18px_40px_rgba(43,33,26,0.14)]">
                 <img
-                  src="/images/hero-interior.jpg"
+                  src="/images/hero-interior.webp"
                   alt="Vintage green leather armchairs and ochre cushions beside Bel-ami's lotus mural"
                   loading="lazy"
                   className="w-full aspect-[3/4] object-cover object-center transition-transform duration-700 hover:scale-[1.03]"

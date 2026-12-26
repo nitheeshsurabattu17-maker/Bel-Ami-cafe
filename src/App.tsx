@@ -12,7 +12,7 @@ import { Lightbox } from './components/Lightbox';
 
 const PRINTED_MENU_SLIDES = [
   {
-    src: '/images/printed-menu.jpg?v=2',
+    src: '/images/printed-menu.webp?v=2',
     alt: 'Original printed menu photograph for Bel-ami Franco-Pondicherrian Café',
     caption:
       'Original printed menu card showing Entrées, Plats, Plaisirs Sucrées, split-shift hours, and Instagram @belami_pondichery.',

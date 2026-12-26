@@ -10,7 +10,7 @@ export function Hero() {
     >
       {/* Authentic Bel-ami first-floor dining room photograph */}
       <img
-        src="/images/interior-nook.jpg"
+        src="/images/interior-nook.webp"
         alt="Inside Bel-ami Franco-Pondicherrian Café in White Town, showing the hand-painted lotus mural, green leather armchairs, glowing table lamps, and evening dining tables"
         fetchPriority="high"
         className="absolute inset-0 w-full h-full object-cover object-center hero-ken-burns"
