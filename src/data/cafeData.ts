@@ -2,7 +2,7 @@
  * Centralized, editable data source for Bel-ami Franco-Pondicherrian Café.
  * All facts are verified from:
  *   1. Google Maps listing: https://maps.app.goo.gl/FjXw81HZSSTn3TAR6
- *   2. Uploaded printed menu photo (Jan 2025): /images/printed-menu.jpg
+ *   2. Uploaded printed menu photo (Jan 2025): /images/printed-menu.webp
  *
  * Fields set to null are intentionally omitted from the UI until verified.
  * Add official email, WhatsApp, or Facebook URLs here whenever available.
@@ -271,7 +271,7 @@ export const MENU_ITEMS: MenuItem[] = [
       { label: 'Veg', price: 345 },
     ],
     dietary: 'veg-option',
-    image: '/images/food-chayo.jpg',
+    image: '/images/food-chayo.webp',
     imageAlt: "Golden fried Vietnamese New Year's chayo spring rolls served with dipping sauce at Bel-ami",
   },
   {
@@ -324,7 +324,7 @@ export const MENU_ITEMS: MenuItem[] = [
       { label: 'Vegan', price: 425 },
     ],
     dietary: 'veg-option',
-    image: '/images/food-bobun.jpg',
+    image: '/images/food-bobun.webp',
     imageAlt: 'Vietnamese Bo bun bowl with herbs, cucumber, carrots, sliced chayo and nuoc mam at Bel-ami',
   },
   {
@@ -456,7 +456,7 @@ export const GALLERY_CATEGORIES: Array<{ id: GalleryCategory; label: string }> =
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'g-entrance',
-    src: '/images/exterior-entrance.jpg',
+    src: '/images/exterior-entrance.webp',
     alt: 'Bel-ami Franco-Pondicherrian Cafe red doorway entrance with bougainvillea and chalkboard on La Bourdonnais Street',
     caption: 'The red doorway entrance beneath the bougainvillea-draped Bel-ami awning on La Bourdonnais Street.',
     category: 'entrance',
@@ -465,7 +465,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-bobun',
-    src: '/images/food-bobun.jpg',
+    src: '/images/food-bobun.webp',
     alt: 'Vietnamese Bo Bun noodle bowl with fresh mint, coriander, cucumber, lime, and chayo rolls at Bel-ami',
     caption: 'Bo bun bowl with fresh mint, coriander, crisp vegetables, sliced chayo, and homemade nuoc mam.',
     category: 'food',
@@ -473,7 +473,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-nook',
-    src: '/images/interior-nook.jpg',
+    src: '/images/interior-nook.webp',
     alt: 'Evening atmosphere inside Bel-ami first-floor dining room with warm lamps, green leather armchairs, and lotus mural',
     caption: 'Warm evening glow inside the first-floor dining room with the hand-painted lotus mural.',
     category: 'interior',
@@ -482,7 +482,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-curry-bowls',
-    src: '/images/food-curry-bowls.jpg',
+    src: '/images/food-curry-bowls.webp',
     alt: 'Blue ceramic curry bowls and steamed white rice set on woven green placemats inside Bel-ami',
     caption: 'House curries served in deep blue ceramics with steamed rice against the sunlit lotus room.',
     category: 'food',
@@ -490,7 +490,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-lounge',
-    src: '/images/hero-interior.jpg',
+    src: '/images/hero-interior.webp',
     alt: 'Green leather armchairs, ochre cushions, and potted plants beside the lotus mural at Bel-ami Pondicherry',
     caption: 'The lotus-mural lounge corner with vintage green leather armchairs and woven olive placemats.',
     category: 'interior',
@@ -498,7 +498,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-chayo',
-    src: '/images/food-chayo.jpg',
+    src: '/images/food-chayo.webp',
     alt: 'Crispy golden Vietnamese New Years chayo spring rolls plated with lettuce, tomato, and dipping sauce',
     caption: "Crispy Vietnamese New Year's chayo served with fresh greens and dipping sauce.",
     category: 'food',
@@ -506,7 +506,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-mirror',
-    src: '/images/interior-mirror.jpg',
+    src: '/images/interior-mirror.webp',
     alt: 'Sunlit dining room at Bel-ami featuring an arched painted partition, red oxide flooring, and White Town street greenery',
     caption: 'Morning light through bamboo blinds, arched painted woodwork, and classic red oxide floors.',
     category: 'interior',
@@ -514,7 +514,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-noodles',
-    src: '/images/food-noodles.jpg',
+    src: '/images/food-noodles.webp',
     alt: 'Fresh noodle bowl topped with tofu, fried shallots, and coriander on a table at Bel-ami',
     caption: 'A steaming bowl of noodles with tofu, herbs, and house accompaniments by the table lamp.',
     category: 'food',
@@ -522,7 +522,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-window',
-    src: '/images/interior-window.jpg',
+    src: '/images/interior-window.webp',
     alt: 'Evening window view from Bel-ami looking across to a blue-shuttered colonial building in White Town',
     caption: 'Twilight reflections from the first-floor window looking over White Town’s heritage streetscape.',
     category: 'ambience',
@@ -530,7 +530,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-crab',
-    src: '/images/food-crab.jpg',
+    src: '/images/food-crab.webp',
     alt: 'Coastal masala crab garnished with fresh coriander served on a green banana leaf at Bel-ami',
     caption: 'Coastal masala crab finished with fresh coriander on a vibrant banana leaf.',
     category: 'food',
@@ -538,7 +538,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-spread',
-    src: '/images/food-spread.jpg',
+    src: '/images/food-spread.webp',
     alt: 'Table spread featuring brioche burger, golden fries, Vietnamese chayo rolls, and black coffee at Bel-ami',
     caption: 'An easy evening table with chayo rolls, burger and fries, and a warm cup of coffee.',
     category: 'ambience',
@@ -546,7 +546,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'g-burger',
-    src: '/images/food-burger.jpg',
+    src: '/images/food-burger.webp',
     alt: 'Brioche burger served with crispy golden fries and two house dips at Bel-ami Pondicherry',
     caption: 'Brioche burger with golden fries and house dips on Bel-ami’s signature woven placemat.',
     category: 'food',
