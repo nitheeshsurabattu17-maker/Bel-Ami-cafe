@@ -271,7 +271,6 @@ export const MENU_ITEMS: MenuItem[] = [
       { label: 'Veg', price: 345 },
     ],
     dietary: 'veg-option',
-    image: '/images/food-chayo.webp',
     imageAlt: "Golden fried Vietnamese New Year's chayo spring rolls served with dipping sauce at Bel-ami",
   },
   {
@@ -324,7 +323,6 @@ export const MENU_ITEMS: MenuItem[] = [
       { label: 'Vegan', price: 425 },
     ],
     dietary: 'veg-option',
-    image: '/images/food-bobun.webp',
     imageAlt: 'Vietnamese Bo bun bowl with herbs, cucumber, carrots, sliced chayo and nuoc mam at Bel-ami',
   },
   {
